@@ -19,7 +19,7 @@ $$
  \qquad
  \max_{|x|\le n} T(0,x)\le C\,g(n).
 $$
-The second bound holds even restricting the walks to the Euclidean ball of radius $2n$. In particular these are two-sided order bounds at prescribed points at distance $n$. We do not identify a limiting constant in the sublinear regime.
+The second bound holds even restricting the walks to the Euclidean ball of radius $2n$. In particular these are two-sided order bounds at prescribed points at distance $n$. For $d=1$ the [one-dimensional supplement](marginal/README.md) determines the leading constant in the sublinear regime. At rate $j^{-3}$ the time is asymptotic to $2n/\log n$ in probability. It has a one-stable limit on scale $2n/\log^2 n$ about the specified cutoff center. The supplement also treats deviations, moments and the adjacent Gaussian transition. The sublinear leading constant in higher dimensions is left open.
 
 For each nonzero lattice vector $v$, Kingman's theorem gives the deterministic limit $\mu(v)=\lim_{k\to\infty}T(0,kv)/k$ as in the question. The environment is ergodic under translation by $v$ and a coordinate path has finite mean cost. Applying the estimates at $n=k|v|$ proves that all these constants are positive if $S$ stays bounded, and all are zero otherwise. On $[2^j,2^{j+1}]$, $L(t)$ is comparable to $L(2^j)$ by monotonicity of $r$ and the ratio $L(2^{j+1})/L(2^j)\to1$. This gives the displayed integral criterion.
 
